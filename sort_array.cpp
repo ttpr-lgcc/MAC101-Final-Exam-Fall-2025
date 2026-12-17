@@ -2,8 +2,8 @@
  * CS101 Final Exam - File 1: sort_array.cpp
  * The Logic Test: Sorting an Array
  *
- * Student Name: ________________________
- * Date: ________________________
+ * Student Name: Shavoya Beecher
+ * Date: 12/17/26
  *
  * OBJECTIVE:
  * Write a program that sorts an array of 100 integers in ascending order.
@@ -46,7 +46,9 @@ int main()
   cout << "Array before sorting:" << endl;
   // Hint: Use a loop to print the first 10-20 elements from the numbers array
   // Example approach: for(int i = 0; i < 10; i++) { cout << numbers[i] << " "; }
-
+    for(int i = 0; i < 20; i++){
+        cout << numbers[i] << " ";
+    }; // Loop to show the 20 elements from the array
   // TODO: Implement your sorting algorithm here
   // BUBBLE SORT APPROACH:
   // - Outer loop: goes through the array multiple times (think: how many passes do you need?)
@@ -66,10 +68,21 @@ int main()
   //         }
   //     }
   // }
-
+    for(int i = 0; i < 99; i++){ 
+        for(int j = 0; j < 99 - 1; j++){
+            if(numbers[j] > numbers[j + 1]){ // Swap. If a number is bigger than j then swap
+                int temp = numbers[j]; // created a temp variable
+                numbers[j] = numbers[j + 1];
+                numbers[j + 1] = temp;
+            }
+        }
+    }
   // TODO: Display the array AFTER sorting
   cout << "\nArray after sorting:" << endl;
   // Hint: Print the first 10-20 elements to verify they're now in order (should be 1, 2, 3, ...)
-
+    for(int i = 0; i < 20; i++){
+        cout << numbers[i] << " ";
+    };
+    
   return 0;
 }
